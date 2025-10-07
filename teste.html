@@ -1,0 +1,54 @@
+
+    <!-- Seção da Roleta -->
+    <section class="roleta-section py-5 text-center">
+        <div class="container">
+          <h2 class="mb-4">🎰Roleta Premiada | Menor Preço</h2>
+          <div class="roleta-wrapper mx-auto mb-4">
+            <div id="roleta" class="roleta">
+              <div class="seta">▼</div>
+              <div class="roleta-circulo">
+                <div class="roleta-item" style="--i: 0;">Desconto 10%</div>
+                <div class="roleta-item" style="--i: 1;">Tente Novamente</div>
+                <div class="roleta-item" style="--i: 2;">Frete Grátis</div>
+                <div class="roleta-item" style="--i: 3;">Cupom R$20</div>
+                <div class="roleta-item" style="--i: 4;">Tente Novamente</div>
+                <div class="roleta-item" style="--i: 5;">Desconto 15%</div>
+              </div>
+            </div>
+          </div>
+          <button class="btn btn-success" onclick="girarRoleta()">Girar</button>
+        </div>
+      </section>
+    
+      <!-- Modal de Resultado da Roleta -->
+      <div class="modal fade" id="modalResultado" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content text-center">
+            <div class="modal-header">
+              <h5 class="modal-title w-100 fw-bold">🎉 Parabéns!</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+              <p id="resultadoTexto" class="fs-4 text-success fw-semibold"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <!-- Seção das Cartas -->
+      <section class="cartas-section py-5 text-center">
+        <div class="container">
+          <h2 class="mb-4">🃏Cartas da Sorte – LR Refrigeração</h2>
+          <div class="cartas-wrapper d-flex flex-wrap justify-content-center gap-3 mb-4">
+            <div class="carta" onclick="virarCarta(this)"><div class="frente"></div><div class="verso">🎁</div></div>
+            <div class="carta" onclick="virarCarta(this)"><div class="frente"></div><div class="verso">😢</div></div>
+            <div class="carta" onclick="virarCarta(this)"><div class="frente"></div><div class="verso">🚚 Frete Grátis</div></div>
+            <div class="carta" onclick="virarCarta(this)"><div class="frente"></div><div class="verso">💸 R$20 Off</div></div>
+            <div class="carta" onclick="virarCarta(this)"><div class="frente"></div><div class="verso">🔁 Tente Novamente</div></div>
+            <div class="carta" onclick="virarCarta(this)"><div class="frente"></div><div class="verso">🎉 15% Desconto</div></div>
+          </div>
+          <div id="resultadoCarta" class="fs-4 fw-bold text-primary"></div>
+        </div>
+      </section>
+    </div>
+    
